@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Next.js build outputs
+.next/
+out/
+build/
+
+# Environment variables (NEVER commit API keys)
+.env
+.env*.local
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
