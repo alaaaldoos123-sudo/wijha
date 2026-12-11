@@ -1,0 +1,24 @@
+[
+  {
+    "major_id": "damascus_it_eng",
+    "track": "general",
+    "max_score_base": 2400,
+    "history": [
+      { "year": 2022, "cutoff_score": 2273 },
+      { "year": 2023, "cutoff_score": 2268 },
+      { "year": 2024, "cutoff_score": 2255 },
+      { "year": 2025, "cutoff_score": 2260 }
+    ]
+  },
+  {
+    "major_id": "damascus_it_eng",
+    "track": "parallel",
+    "max_score_base": 2400,
+    "history": [
+      { "year": 2022, "cutoff_score": 2215 },
+      { "year": 2023, "cutoff_score": 2208 },
+      { "year": 2024, "cutoff_score": 2195 },
+      { "year": 2025, "cutoff_score": 2202 }
+    ]
+  }
+]
