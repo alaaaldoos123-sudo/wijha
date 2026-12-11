@@ -15,7 +15,3 @@
 - **Styling:** Tailwind CSS + Shadcn/UI
 - **Validation:** Zod
 - **AI & Cache:** `@google/generative-ai`, `groq-sdk`, `@upstash/redis`, `@upstash/ratelimit`
-
-## Code Quality Standards
-- Every JSON change in `/data` must pass `npm run validate-data`.
-- Keep components modular, accessible, and mobile-first.

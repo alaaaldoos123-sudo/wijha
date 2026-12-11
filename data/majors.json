@@ -1,0 +1,14 @@
+[
+  {
+    "id": "damascus_it_eng",
+    "name_ar": "الهندسة المعلوماتية",
+    "university_ar": "جامعة دمشق",
+    "city_ar": "دمشق",
+    "degree_type": "bachelor",
+    "duration_years": 5,
+    "branch_eligibility": ["scientific"],
+    "has_aptitude_test": false,
+    "bridging_available": false,
+    "summary_ar": "تخصص هندسي يجمع بين علوم الحاسوب، هندسة البرمجيات، الذكاء الاصطناعي، والشبكات، ويؤهل الخريجين لسوق العمل التقني المحلي والعالمي."
+  }
+]
