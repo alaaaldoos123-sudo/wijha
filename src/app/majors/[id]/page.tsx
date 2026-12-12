@@ -10,6 +10,7 @@ import {
   MajorProfileSchema,
 } from "@/schemas/major.schema";
 import { toNetPercentage } from "@/lib/scoring";
+import MajorDetailActions from "@/components/MajorDetailActions";
 
 const FINANCIAL_LOAD_LABELS: Record<"low" | "medium" | "high", string> = {
   low: "منخفضة",
@@ -50,8 +51,7 @@ export default async function MajorDetailPage({
 
   return (
     <main className="mx-auto max-w-4xl px-4 py-8 sm:px-6">
-      {/* شريط العودة */}
-      <div className="mb-6">
+      <div className="mb-6 print:hidden">
         <Link
           href="/"
           className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100"
@@ -64,7 +64,7 @@ export default async function MajorDetailPage({
       {/* بطاقة الترويسة */}
       <header className="mb-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
         <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-teal-800">
-          <span className="rounded-full bg-teal-50 px-3 py-1 border border-teal-200">
+          <span className="rounded-full border border-teal-200 bg-teal-50 px-3 py-1">
             {major.university_ar} • {major.city_ar}
           </span>
           <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-700">
@@ -74,7 +74,7 @@ export default async function MajorDetailPage({
             مستوى الصعوبة: {profile.overview.difficulty_level} / 5
           </span>
           {major.has_aptitude_test && (
-            <span className="rounded-full bg-purple-50 px-3 py-1 text-purple-800 border border-purple-200">
+            <span className="rounded-full border border-purple-200 bg-purple-50 px-3 py-1 text-purple-800">
               يتطلب فحص قبول عملي
             </span>
           )}
@@ -87,6 +87,14 @@ export default async function MajorDetailPage({
           {major.summary_ar}
         </p>
       </header>
+
+      {/* التقييم الشخصي للطالب + أزرار المقارنة والرغبات */}
+      <MajorDetailActions
+        majorId={major.id}
+        branchEligibility={major.branch_eligibility}
+        generalCutoff={generalCutoff}
+        parallelCutoff={parallelCutoff}
+      />
 
       {/* سجل معدلات القبول (عام وموازي) */}
       <section className="mb-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
@@ -133,7 +141,6 @@ export default async function MajorDetailPage({
 
       {/* الأقسام التفصيلية */}
       <div className="space-y-6">
-        {/* 1. نظرة عامة والحياة الجامعية */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
           <h2 className="mb-3 text-lg font-bold text-slate-900">
             نظرة عامة والحياة الجامعية
@@ -147,7 +154,6 @@ export default async function MajorDetailPage({
           </p>
         </section>
 
-        {/* 2. المواد والتخصصات */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
           <h2 className="mb-3 text-lg font-bold text-slate-900">
             المقررات الأساسية والتخصصات
@@ -180,7 +186,6 @@ export default async function MajorDetailPage({
           </p>
         </section>
 
-        {/* 3. الأدوات والتكاليف */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
           <div className="mb-3 flex items-center justify-between">
             <h2 className="text-lg font-bold text-slate-900">
@@ -205,7 +210,6 @@ export default async function MajorDetailPage({
           </p>
         </section>
 
-        {/* 4. خرافات وحقائق */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
           <h2 className="mb-3 text-lg font-bold text-slate-900">
             شائعات وحقائق حول التخصص
@@ -228,7 +232,6 @@ export default async function MajorDetailPage({
           </div>
         </section>
 
-        {/* 5. المستقبل وسوق العمل */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
           <h2 className="mb-3 text-lg font-bold text-slate-900">
             المستقبل المهني وسوق العمل
@@ -237,7 +240,7 @@ export default async function MajorDetailPage({
             {profile.career_and_future.job_titles_ar.map((title) => (
               <span
                 key={title}
-                className="rounded-lg bg-teal-50 px-3 py-1 text-xs font-medium text-teal-800 border border-teal-100"
+                className="rounded-lg border border-teal-100 bg-teal-50 px-3 py-1 text-xs font-medium text-teal-800"
               >
                 {title}
               </span>
