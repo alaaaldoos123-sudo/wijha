@@ -10,5 +10,41 @@
     "has_aptitude_test": false,
     "bridging_available": false,
     "summary_ar": "تخصص هندسي يجمع بين علوم الحاسوب، هندسة البرمجيات، الذكاء الاصطناعي، والشبكات، ويؤهل الخريجين لسوق العمل التقني المحلي والعالمي."
+  },
+  {
+    "id": "damascus_medicine",
+    "name_ar": "الطب البشري",
+    "university_ar": "جامعة دمشق",
+    "city_ar": "دمشق",
+    "degree_type": "bachelor",
+    "duration_years": 6,
+    "branch_eligibility": ["scientific"],
+    "has_aptitude_test": false,
+    "bridging_available": false,
+    "summary_ar": "دراسة العلوم الطبية والسريرية لتأهيل الأطباء في التشخيص والعلاج والبحث الطبي، وتُعدّ من أعلى التخصصات تنافسية في المفاضلة."
+  },
+  {
+    "id": "damascus_arch_eng",
+    "name_ar": "الهندسة المعمارية",
+    "university_ar": "جامعة دمشق",
+    "city_ar": "دمشق",
+    "degree_type": "bachelor",
+    "duration_years": 5,
+    "branch_eligibility": ["scientific"],
+    "has_aptitude_test": true,
+    "bridging_available": false,
+    "summary_ar": "تخصص يمزج بين الفن والتصميم والهندسة الإنشائية والتخطيط العمراني، ويتطلب اجتياز فحص قبول عملي في الرسم والتصور الفراغي."
+  },
+  {
+    "id": "damascus_economics",
+    "name_ar": "الاقتصاد",
+    "university_ar": "جامعة دمشق",
+    "city_ar": "دمشق",
+    "degree_type": "bachelor",
+    "duration_years": 4,
+    "branch_eligibility": ["scientific", "literary"],
+    "has_aptitude_test": false,
+    "bridging_available": false,
+    "summary_ar": "دراسة العلوم المالية والمصرفية والمحاسبة وإدارة الأعمال والعلوم الاقتصادية، متاح لطلاب الفرعين العلمي والأدبي."
   }
 ]
