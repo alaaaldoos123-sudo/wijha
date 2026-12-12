@@ -16,14 +16,14 @@ export const MajorSchema = z.object({
 export const MajorsListSchema = z.array(MajorSchema).min(1);
 
 export const CutoffEntrySchema = z.object({
-  year: z.number().int().min(2018).max(2030),
+  year: z.number().int().min(2018).max(2035),
   cutoff_score: z.number().positive(),
+  max_score: z.number().positive(),
 });
 
 export const MajorCutoffSchema = z.object({
   major_id: z.string().min(1),
   track: z.enum(["general", "parallel"]),
-  max_score_base: z.number().positive(),
   history: z.array(CutoffEntrySchema).min(3, "يجب توفر 3 سنوات على الأقل لحساب المؤشر الإحصائي"),
 });
 
